@@ -138,7 +138,7 @@ p.body strong{color:var(--ink); font-weight:600}
 .mx th,.mx td{padding:13px 16px; border-bottom:1px solid var(--rule-2); text-align:left; vertical-align:middle}
 .mx tbody tr:last-child th,.mx tbody tr:last-child td{border-bottom:none}
 .mx thead th{background:var(--surface-2); border-bottom:1px solid var(--rule); font-size:11.6px; font-weight:600; color:var(--ink-3); line-height:1.4; white-space:nowrap}
-.mx thead th.c{text-align:center; width:76px}
+.mx thead th.c{text-align:center; width:66px}
 .mx thead th.c b{display:block; font-family:var(--num); color:var(--violet); letter-spacing:.12em}
 .mx tbody th{font-size:14.6px; font-weight:700; color:var(--ink); white-space:nowrap}
 .mx td.c{text-align:center}
@@ -218,6 +218,7 @@ footer.doc{margin-top:52px; border-top:1px solid var(--rule); padding:28px 46px 
   .mx td.out{display:none}
   .out-m{display:block!important}
 }
+@media (min-width:1240px){.mx td.out{white-space:nowrap}}
 .out-m{display:none; margin-top:4px; font-size:12.8px; font-weight:400; color:var(--ink-2); line-height:1.55}
 
 @media print{
@@ -397,24 +398,24 @@ footer.doc{margin-top:52px; border-top:1px solid var(--rule); padding:28px 46px 
         </tr>
       </thead>
       <tbody>
-        <tr><th scope="row">사업 아이템 발굴 · 검증<div class="chips"><span>사업 전략</span><span>창업·운영</span><span>AI 전환</span></div><div class="out-m">아이템별 시장성 · 수익구조 · 투자 적합성 판정, 1순위 사업 구상서</div></th>
+        <tr><th scope="row">사업 아이템 발굴 · 검증<div class="chips"><span>사업 전략</span><span>창업·운영</span><span>AI 전환</span></div><div class="out-m">아이템별 진입 판정, 1순위 사업 구상서</div></th>
           <td class="c"><span class="dot" aria-label="핵심"></span></td><td class="c"><span class="dot sub" aria-label="보조"></span></td><td class="c"></td><td class="c"></td><td class="c"><span class="dot sub" aria-label="보조"></span></td>
-          <td class="out">아이템별 시장성 · 수익구조 · 투자 적합성 판정, 1순위 사업 구상서</td></tr>
+          <td class="out">아이템별 진입 판정, 1순위 사업 구상서</td></tr>
         <tr><th scope="row">신규 법인 설립 · 초기 운영<div class="chips"><span>창업·운영</span><span>로드맵</span><span>사업 전략</span><span>AI 전환</span></div><div class="out-m">사업계획, 초기 고객 확보, 팀 · 외주 구성과 운영</div></th>
           <td class="c"><span class="dot sub" aria-label="보조"></span></td><td class="c"><span class="dot" aria-label="핵심"></span></td><td class="c"><span class="dot" aria-label="핵심"></span></td><td class="c"></td><td class="c"><span class="dot sub" aria-label="보조"></span></td>
           <td class="out">사업계획, 초기 고객 확보, 팀 · 외주 구성과 운영</td></tr>
         <tr><th scope="row">투자 유치 준비<div class="chips"><span>사업 전략</span><span>창업·운영</span><span>로드맵</span><span>AI 전환</span></div><div class="out-m">사업계획서, IR 자료, 단계별 마일스톤</div></th>
           <td class="c"><span class="dot" aria-label="핵심"></span></td><td class="c"><span class="dot" aria-label="핵심"></span></td><td class="c"><span class="dot sub" aria-label="보조"></span></td><td class="c"></td><td class="c"><span class="dot sub" aria-label="보조"></span></td>
           <td class="out">사업계획서, IR 자료, 단계별 마일스톤</td></tr>
-        <tr><th scope="row">연계 사업 로드맵 · 실행 관리<div class="chips"><span>로드맵</span><span>사업 전략</span><span>AI 전환</span></div><div class="out-m">여러 기업 · 기관이 얽힌 사업의 우선순위, 로드맵, 액션플랜, 실행 점검</div></th>
+        <tr><th scope="row">연계 사업 로드맵 · 실행 관리<div class="chips"><span>로드맵</span><span>사업 전략</span><span>AI 전환</span></div><div class="out-m">우선순위, 로드맵, 액션플랜, 실행 점검</div></th>
           <td class="c"><span class="dot sub" aria-label="보조"></span></td><td class="c"></td><td class="c"><span class="dot" aria-label="핵심"></span></td><td class="c"></td><td class="c"><span class="dot sub" aria-label="보조"></span></td>
-          <td class="out">여러 기업 · 기관이 얽힌 사업의 우선순위, 로드맵, 액션플랜, 실행 점검</td></tr>
+          <td class="out">우선순위, 로드맵, 액션플랜, 실행 점검</td></tr>
         <tr><th scope="row">기업 시장 진입 · 마케팅 지원<div class="chips"><span>마케팅</span><span>사업 전략</span><span>AI 전환</span></div><div class="out-m">포지셔닝, 시장 진입 계획, 캠페인 실행</div></th>
           <td class="c"><span class="dot sub" aria-label="보조"></span></td><td class="c"></td><td class="c"></td><td class="c"><span class="dot" aria-label="핵심"></span></td><td class="c"><span class="dot sub" aria-label="보조"></span></td>
           <td class="out">포지셔닝, 시장 진입 계획, 캠페인 실행</td></tr>
-        <tr><th scope="row">기업 AI 전환 진단 · 구축<div class="chips"><span>AI 전환</span><span>로드맵</span></div><div class="out-m">업무 진단서, AI 도입 로드맵, AI 팀 구축</div></th>
-          <td class="c"></td><td class="c"></td><td class="c"><span class="dot sub" aria-label="보조"></span></td><td class="c"></td><td class="c"><span class="dot" aria-label="핵심"></span></td>
-          <td class="out">업무 진단서, AI 도입 로드맵, AI 팀 구축</td></tr>
+        <tr><th scope="row">기업 AI 전환 진단 · 구축<div class="chips"><span>AI 전환</span><span>사업 전략</span><span>창업·운영</span><span>로드맵</span><span>마케팅</span></div><div class="out-m">사업 · 운영 · 마케팅 전 업무 진단, AI 도입 로드맵, AI 팀 구축</div></th>
+          <td class="c"><span class="dot sub" aria-label="보조"></span></td><td class="c"><span class="dot sub" aria-label="보조"></span></td><td class="c"><span class="dot sub" aria-label="보조"></span></td><td class="c"><span class="dot sub" aria-label="보조"></span></td><td class="c"><span class="dot" aria-label="핵심"></span></td>
+          <td class="out">사업 · 운영 · 마케팅 전 업무 진단, AI 도입 로드맵, AI 팀 구축</td></tr>
       </tbody>
     </table>
   </div>
