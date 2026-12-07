@@ -177,6 +177,46 @@ footer.doc{margin-top:52px; border-top:1px solid var(--rule); padding:28px 46px 
 .fgrid dd a{color:var(--accent); text-decoration:none}
 .fgrid dd a:hover{text-decoration:underline}
 
+
+/* 경력 지도 */
+:root{--bar:#2B3878; --bar-ink:#fff; --bar-hi:#4338CA; --bar-soft:#DCE2F5; --bar-soft-ink:#2B3878}
+:root[data-theme="dark"]{--bar:#3A4790; --bar-hi:#6A5FE8; --bar-soft:#272D4A; --bar-soft-ink:#B9C2EE}
+.tl-wrap{background:var(--surface); border:1px solid var(--rule); border-radius:10px; box-shadow:var(--shadow); padding:20px 22px 8px; overflow-x:auto}
+.tl{position:relative; min-width:760px}
+.tl-grid{position:absolute; left:124px; right:0; top:0; bottom:26px; pointer-events:none}
+.tl-grid b{position:absolute; top:0; bottom:0; border-left:1px dashed var(--rule)}
+.tl-grid em{position:absolute; top:0; bottom:-24px; border-left:2px solid var(--accent); width:0; display:flex; align-items:flex-end; padding-bottom:4px}
+.tl-grid em::after{content:"현재"; transform:translateX(-50%); margin-left:-1px; background:var(--surface); padding:0 3px; font-size:11px; font-weight:700; color:var(--accent); font-style:normal; line-height:1; white-space:nowrap}
+.lane{display:grid; grid-template-columns:124px minmax(0,1fr); align-items:center; min-height:48px}
+.lane .ln{font-size:13px; font-weight:700; color:var(--ink); padding-right:10px; line-height:1.35}
+.lane .tr{position:relative; height:32px}
+.seg{position:absolute; top:0; height:32px; border-radius:0; display:flex; align-items:center; overflow:hidden; color:var(--bar-ink)}
+.seg i{font-style:normal; font-size:12px; font-weight:600; white-space:nowrap; padding-left:26px; letter-spacing:-.01em}
+.seg.b{background:linear-gradient(90deg, transparent, var(--bar) 34px)}
+.seg.s{background:linear-gradient(90deg, transparent, var(--bar-soft) 34px); color:var(--bar-soft-ink)}
+.seg.h{background:linear-gradient(90deg, transparent, var(--bar-hi) 30px); z-index:2}
+.seg.f{background:linear-gradient(90deg, transparent, var(--bar-hi)); border-radius:0}
+.seg.c{background:var(--bar)}
+.seg.s.c{background:var(--bar-soft)}
+.seg.b:has(+ .seg.c), .seg.s:has(+ .seg.c){border-radius:0}
+.seg.in{background:var(--bar-hi); border-radius:0; justify-content:center; outline:2px solid var(--surface)}
+.seg.in i{padding:0}
+.seg.c i{padding-left:14px}
+.seg.ai{background:linear-gradient(90deg, transparent, var(--bar-hi) 60%)}
+.seg.r{justify-content:flex-end}
+.seg.r i{padding-right:14px}
+.olab{position:absolute; top:0; height:32px; display:flex; align-items:center; font-size:12px; font-weight:700; color:var(--accent); white-space:nowrap}
+.axis{min-height:26px}
+.ticks{height:26px}
+.ticks span{position:absolute; top:6px; transform:translateX(-50%); font-family:var(--num); font-size:11.5px; font-weight:600; color:var(--ink-3)}
+.ticks span:first-child{transform:none}
+.tl-leg{flex-wrap:wrap}
+.sw{display:inline-block; width:16px; height:10px; border-radius:2px; margin-right:6px; vertical-align:-1px}
+.sw.b{background:var(--bar)} .sw.h{background:var(--bar-hi)} .sw.s{background:var(--bar-soft); border:1px solid var(--rule)}
+.tl-hint{display:none; margin-left:auto}
+@media (max-width:900px){.tl-hint{display:inline}}
+@media print{.tl-wrap{box-shadow:none; overflow:visible} .seg,.sw,.tl-grid em{-webkit-print-color-adjust:exact; print-color-adjust:exact}}
+
 @media (max-width:1080px){
   .shell{grid-template-columns:1fr}
   .rail{position:static; height:auto; border-right:none; border-bottom:1px solid var(--rule); padding:16px 24px; flex-direction:row; align-items:center; justify-content:space-between; gap:14px}
@@ -254,6 +294,7 @@ footer.doc{margin-top:52px; border-top:1px solid var(--rule); padding:28px 46px 
     <div class="sub">Business Strategist<br>AI Team Architect</div>
   </div>
   <nav id="nav" aria-label="목차">
+    <a href="#s0"><span class="n">00</span><span>한눈에 보는 25년</span></a>
     <a href="#s1"><span class="n">01</span><span>소개</span></a>
     <a href="#s2"><span class="n">02</span><span>다섯 가지 강점</span></a>
     <a class="sub" href="#k1">사업 전략·모델 설계</a>
@@ -293,6 +334,23 @@ footer.doc{margin-top:52px; border-top:1px solid var(--rule); padding:28px 46px 
 </header>
 
 <div class="wrap">
+
+<section id="s0" class="mapsec">
+  <div class="sec-head"><h2>한눈에 보는 25년</h2></div>
+  <div class="rule"></div>
+  <p class="sec-sub">어떤 업무 경험을 어느 시기에 쌓아왔는지 정리했습니다. 실행에서 전략으로, 창업을 거쳐 AI 전환까지 경험의 폭을 넓혀왔습니다.</p>
+  <div class="tl-wrap"><div class="tl">
+    <div class="tl-grid"><b style="left:15.385%"></b><b style="left:34.615%"></b><b style="left:53.846%"></b><b style="left:73.077%"></b><b style="left:92.308%"></b><em style="left:99.731%"></em></div>
+    <div class="lane"><div class="ln">서비스 기획 · 개발</div><div class="tr"><span class="seg b" style="left:0.000%;width:15.385%"><i>위치기반 서비스</i></span><span class="seg s c" style="left:15.385%;width:84.346%"><i>웹 · 앱 서비스 기획 · UI/UX 기획</i></span></div></div>
+    <div class="lane"><div class="ln">광고 · 마케팅</div><div class="tr"><span class="seg b" style="left:15.385%;width:34.615%"><i>프로모션 · 매체 · 통합 캠페인 · 글로벌 디지털 PM</i></span><span class="seg s c" style="left:50.000%;width:49.731%"><i>브랜드 · 마케팅 전략으로 확장</i></span></div></div>
+    <div class="lane"><div class="ln">사업 전략 · 컨설팅</div><div class="tr"><span class="seg s" style="left:23.077%;width:26.923%"><i>경영기획 · 전략 자문</i></span><span class="seg b c" style="left:50.000%;width:49.731%"><i>전사 전략 · 신규 사업 모델 · 기업 컨설팅</i></span></div></div>
+    <div class="lane"><div class="ln">창업 · 사업 운영</div><div class="tr"><span class="seg b r" style="left:61.538%;width:38.192%"><i>1인 사업 운영</i></span><span class="seg h in" style="left:71.923%;width:8.462%"><i>법인 창업</i></span></div></div>
+    <div class="lane"><div class="ln">교육</div><div class="tr"><span class="seg s" style="left:65.385%;width:34.346%"><i>광고 · 마케팅 강의</i></span></div></div>
+    <div class="lane"><div class="ln">AI 전환</div><div class="tr"><span class="seg h ai" style="left:84.615%;width:15.115%"></span><span class="olab" style="right:15.985%">AI 강의 · 전환 전략 · AI 팀 구축</span></div></div>
+    <div class="lane axis"><div class="ln"></div><div class="tr ticks"><span style="left:0.000%">2001</span><span style="left:15.385%">2005</span><span style="left:34.615%">2010</span><span style="left:53.846%">2015</span><span style="left:73.077%">2020</span><span style="left:92.308%">2025</span></div></div>
+  </div></div>
+  <div class="legend tl-leg"><span><span class="sw b"></span>주력으로 쌓은 경험</span><span><span class="sw s"></span>병행 · 확장한 경험</span><span><span class="sw h"></span>창업 · 현재 주력</span><span class="tl-hint">좌우로 밀어서 보세요</span></div>
+</section>
 
 <section id="s1">
   <div class="sec-head"><span class="no">01</span><h2>소개</h2></div>
